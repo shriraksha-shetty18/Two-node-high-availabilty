@@ -377,4 +377,4 @@ The `screenshots/` directory contains implementation screenshots demonstrating:
 
 This project demonstrates a lightweight two-node high-availability framework integrating network-level failover, container orchestration, workload recovery, and a web-based management dashboard.
 
-The implementation demonstrates how Keepalived, Docker, and a custom Python-based orchestration layer can work together to provide service continuity with relatively minimal infrastructure.
+ 
